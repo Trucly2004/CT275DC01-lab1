@@ -1,88 +1,235 @@
 <!DOCTYPE html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta
-			name="viewport"
-			content="width=device-width, initial-scale=1, shrink-to-fit=no"
-		/>
-		<title>Grid Template for Bootstrap</title>
-	</head>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	<body>
-		<h1><img src="img/logo.jpg" /></h1>
-		<div>
-			<a href="#">Trang chủ</a>
-			<a href="#">Dịch vụ</a>
-			<a href="#">Về chúng tôi</a>
-			<a href="#">FAQ</a>
-			<a href="#">Liên hệ</a>
-		</div>
-		<hr />
-		<div>
-			<div>
-				<img
-					alt="First slide"
-					src="img/1.jpg"
-				/>
-			</div>
-			<div>
-				<img
-					alt="Second slide"
-					src="img/2.jpg"
-				/>
-			</div>
-			<div>
-				<img
-					alt="Third slide"
-					src="img/3.jpg"
-				/>
-			</div>
-		</div>
-		<div>
-			<img src="img/11.jpg" />
-			<h4>Điểm du lịch 1</h4>
-			<p>
-				Đây là địa điểm du lịch 1, chi tiết về điểm du lịch này các bạn có thể
-				có được bằng cách liên lạc với chúng tôi trực tiếp qua điện thoại hoặc
-				email.
-			</p>
-		</div>
-		<div>
-			<img src="img/12.jpg" />
-			<h4>Điểm du lịch 2</h4>
-			<p>
-				Đây là địa điểm du lịch 2, chi tiết về điểm du lịch này các bạn có thể
-				có được bằng cách liên lạc với chúng tôi trực tiếp qua điện thoại hoặc
-				email.
-			</p>
-		</div>
-		<div>
-			<img src="img/13.jpg" />
-			<h4>Điểm du lịch 3</h4>
-			<p>
-				Đây là địa điểm du lịch 3, chi tiết về điểm du lịch này các bạn có thể
-				có được bằng cách liên lạc với chúng tôi trực tiếp qua điện thoại hoặc
-				email.
-			</p>
-		</div>
-		<div>
-			<h4>Hãy liên hệ với chúng tôi!</h4>
-			<p>Chúng tôi mong muốn lắng nghe từ bạn.</p>
-			<a href="#">Liên hệ</a>
-		</div>
-		<hr />
-		<footer>
-			<div>
-				<p>© Bản quyền thuộc về Công ty Du lịch Bụi.</p>
-				<ul>
-					<li><a href="#">Trang chủ</a></li>
-					<li><a href="#">Dịch vụ</a></li>
-					<li><a href="#">Về chúng tôi</a></li>
-					<li><a href="#">FAQ</a></li>
-					<li><a href="#">Liên hệ</a></li>
-				</ul>
-			</div>
-		</footer>
-	</body>
+    <title>Tourist Sports - Trang chủ</title>
+
+    <link href="css/all.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f8fb;
+            color: #333;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1100px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo img {
+            width: 230px;
+            max-width: 100%;
+        }
+
+        nav {
+            display: flex;
+            gap: 3px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            background: #1769aa;
+            padding: 12px 17px;
+            transition: 0.3s;
+        }
+
+        nav a:first-child {
+            border-radius: 7px 0 0 7px;
+        }
+
+        nav a:last-child {
+            border-radius: 0 7px 7px 0;
+        }
+
+        nav a:hover {
+            background: #0d4f82;
+        }
+
+        .banner {
+            margin-top: 25px;
+        }
+
+        .banner img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .destinations {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            text-align: center;
+            padding: 15px;
+            border-radius: 12px;
+            background: white;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 9px;
+        }
+
+        .card h2 {
+            color: #1769aa;
+            font-size: 22px;
+            margin: 15px 0 8px;
+        }
+
+        .card p {
+            line-height: 1.6;
+            color: #666;
+        }
+
+        footer {
+            margin-top: 35px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #777;
+        }
+
+        footer a {
+            color: #1769aa;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .destinations {
+                grid-template-columns: 1fr;
+            }
+
+            .banner img {
+                height: 250px;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Tourist Sports">
+        </div>
+
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="service.html">Dịch vụ</a>
+            <a href="about.html">Về chúng tôi</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Liên hệ</a>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <img src="img/2.jpg" alt="Du lịch">
+    </div>
+
+    <section class="destinations">
+
+        <div class="card">
+            <img src="img/11.jpg" alt="Điểm du lịch 1">
+            <h2>Điểm du lịch 1</h2>
+            <p>
+                Khám phá những địa điểm tuyệt đẹp
+                cùng những trải nghiệm đáng nhớ.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="img/12.jpg" alt="Điểm du lịch 2">
+            <h2>Điểm du lịch 2</h2>
+            <p>
+                Tận hưởng kỳ nghỉ thư giãn với
+                cảnh đẹp và dịch vụ chất lượng.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="img/13.jpg" alt="Điểm du lịch 3">
+            <h2>Điểm du lịch 3</h2>
+            <p>
+                Những chuyến đi thú vị dành cho
+                gia đình, bạn bè và người thân.
+            </p>
+        </div>
+
+    </section>
+
+    <footer>
+        <div>
+            © Bản quyền thuộc về Công ty Du lịch Bụi.
+        </div>
+
+        <div>
+            <a href="index.html">Trang chủ</a>
+            <a href="service.html">Dịch vụ</a>
+            <a href="about.html">Về chúng tôi</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Liên hệ</a>
+        </div>
+    </footer>
+
+</div>
+
+</body>
 </html>

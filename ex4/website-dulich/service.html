@@ -1,71 +1,299 @@
 <!DOCTYPE html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta
-			name="viewport"
-			content="width=device-width, initial-scale=1, shrink-to-fit=no"
-		/>
-		<title>Grid Template for Bootstrap</title>
-	</head>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	<body>
-		<h1><img src="img/logo.jpg" /></h1>
-		<div>
-			<a href="#">Trang chủ</a>
-			<a href="#">Dịch vụ</a>
-			<a href="#">Về chúng tôi</a>
-			<a href="#">FAQ</a>
-			<a href="#">Liên hệ</a>
-		</div>
-		<hr />
-		<h2 style="margin: 0"><b>Các dịch vụ</b></h2>
-		<hr />
-		<div>
-			<p>Thành phố</p>
-			<div>
-				<p>19.999.999 VNĐ</p>
-				<p>Bao gồm mọi chi phí</p>
-				<p>1 Hướng dẫn viên</p>
-				<p>Phòng VIP</p>
-				<p>Giảm giá 50%</p>
-				<a href="#">Đăng ký ngay</a>
-			</div>
-		</div>
-		<div>
-			<p>Bãi biển</p>
-			<div>
-				<p>19.999.999 VNĐ</p>
-				<p>Bao gồm mọi chi phí</p>
-				<p>1 Hướng dẫn viên</p>
-				<p>Phòng VIP</p>
-				<p>Thức ăn miễn phí</p>
-				<a href="#">Đăng ký ngay</a>
-			</div>
-		</div>
-		<div>
-			<p>Tiết kiệm</p>
-			<div>
-				<p>9.999.999 VNĐ</p>
-				<p>Bao gồm mọi chi phí</p>
-				<p>1 Hướng dẫn viên</p>
-				<p>Phòng bình dân</p>
-				<p>Giảm giá thức ăn 10%</p>
-				<a href="#">Đăng ký ngay</a>
-			</div>
-		</div>
-		<hr />
-		<footer>
-			<div>
-				<p>© Bản quyền thuộc về Công ty Du lịch Bụi.</p>
-				<ul>
-					<li><a href="#">Trang chủ</a></li>
-					<li><a href="#">Dịch vụ</a></li>
-					<li><a href="#">Về chúng tôi</a></li>
-					<li><a href="#">FAQ</a></li>
-					<li><a href="#">Liên hệ</a></li>
-				</ul>
-			</div>
-		</footer>
-	</body>
+    <title>Các dịch vụ</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f8fb;
+            color: #333;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1100px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo img {
+            width: 230px;
+        }
+
+        nav {
+            display: flex;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            background: #1769aa;
+            padding: 12px 16px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #0d4f82;
+        }
+
+        nav a:first-child {
+            border-radius: 7px 0 0 7px;
+        }
+
+        nav a:last-child {
+            border-radius: 0 7px 7px 0;
+        }
+
+        .title {
+            text-align: center;
+            margin: 35px 0;
+        }
+
+        .title h1 {
+            color: #1769aa;
+            font-size: 34px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service {
+            border-radius: 12px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .service:hover {
+            transform: translateY(-7px);
+        }
+
+        .service-title {
+            text-align: center;
+            background: #1769aa;
+            color: white;
+            padding: 18px;
+            font-size: 22px;
+        }
+
+        .price {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            color: #1769aa;
+            padding: 22px 10px;
+            background: #f3f8fc;
+        }
+
+        .service ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .service li {
+            text-align: center;
+            padding: 16px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .register {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .register a {
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            background: #1769aa;
+            padding: 12px 25px;
+            border-radius: 7px;
+            transition: 0.3s;
+        }
+
+        .register a:hover {
+            background: #0d4f82;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        footer a {
+            color: #1769aa;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .services {
+                grid-template-columns: 1fr;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Tourist Sports">
+        </div>
+
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="service.html">Dịch vụ</a>
+            <a href="about.html">Về chúng tôi</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Liên hệ</a>
+        </nav>
+
+    </header>
+
+    <div class="title">
+        <h1>Các dịch vụ</h1>
+        <p>Lựa chọn chuyến đi phù hợp với bạn</p>
+    </div>
+
+    <section class="services">
+
+        <div class="service">
+
+            <div class="service-title">
+                Thành phố
+            </div>
+
+            <div class="price">
+                19.999.999 VNĐ
+            </div>
+
+            <ul>
+                <li>✓ Bao gồm mọi chi phí</li>
+                <li>✓ 1 hướng dẫn viên</li>
+                <li>✓ Phòng VIP</li>
+                <li>✓ Giảm giá 50%</li>
+            </ul>
+
+            <div class="register">
+                <a href="#">Đăng ký ngay</a>
+            </div>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-title">
+                Bãi biển
+            </div>
+
+            <div class="price">
+                19.999.999 VNĐ
+            </div>
+
+            <ul>
+                <li>✓ Bao gồm mọi chi phí</li>
+                <li>✓ 1 hướng dẫn viên</li>
+                <li>✓ Phòng VIP</li>
+                <li>✓ Thức ăn miễn phí</li>
+            </ul>
+
+            <div class="register">
+                <a href="#">Đăng ký ngay</a>
+            </div>
+
+        </div>
+
+
+        <div class="service">
+
+            <div class="service-title">
+                Tiết kiệm
+            </div>
+
+            <div class="price">
+                9.999.999 VNĐ
+            </div>
+
+            <ul>
+                <li>✓ Bao gồm mọi chi phí</li>
+                <li>✓ 1 hướng dẫn viên</li>
+                <li>✓ Phòng bình dân</li>
+                <li>✓ Giảm giá thức ăn 10%</li>
+            </ul>
+
+            <div class="register">
+                <a href="#">Đăng ký ngay</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div>
+            © Bản quyền thuộc về Công ty Du lịch Bụi.
+        </div>
+
+        <div>
+            <a href="index.html">Trang chủ</a>
+            <a href="service.html">Dịch vụ</a>
+            <a href="about.html">Về chúng tôi</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Liên hệ</a>
+        </div>
+
+    </footer>
+
+</div>
+
+</body>
 </html>
